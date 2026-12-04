@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <div class="container py-4">
+        <form class="was-validated">
+            <div class="row">
+                <div class="col-md-6 mt-5">
+                    <label class="form-label">City</label>
+                    <input type="text" class="form-control" placeholder="Enter City" required>
+                    <div class="valid-feedback">City Looks Good</div>
+                    <div class="invalid-feedback">Please Enter a Valid City</div>
+                </div>
+
+                <div class="col-sm-6 mt-5">
+                    <label class="form-label">State</label>
+                    <select class="form-select" required>
+                        <option value="">Choose...</option>
+                        <option>Gujarat</option>
+                        <option>Maharashtra</option>
+                        <option>Punjab</option>
+                    </select>
+                    <div class="valid-feedback">State Selected</div>
+                    <div class="invalid-feedback">Please Choose a State</div>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

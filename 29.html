@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <div class="container bg-light P-5">
+
+        <form class="mt-4">
+
+            <h4>User Information</h4>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="form-floating">
+                        <input type="text" class="form-control" placeholder="Enter Username" disabled>
+                        <label class="fw-bold">Username</label>
+                    </div>
+                    <div class="form-text">This Field is disabled</div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="form-floating">
+                        <input type="email" class="form-control" placeholder="Enter Email">
+                        <label class="fw-bold">Email</label>
+                    </div>
+                    <div class="form-text">We'll never share your email with anyone</div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="form-text">User ID (Auto-Assigned)</div>
+                    <div class="form-text">IN-001</div>
+                </div>
+            </div>
+
+            <h4>Location</h4>
+            <div class="row">
+                <div class="col">
+                    <div class="form-floating">
+                        <select class="form-select">
+                            <option value="" class="fw-bold">Select Your City</option>
+                            <option>Ahmedabad</option>
+                            <option>Surat</option>
+                            <option>Vadodara</option>
+                            <option>Amreli</option>
+                            <option>Bhavnagar</option>
+                        </select>
+                        <label>City</label>
+                    </div>
+                </div>
+            </div>
+
+            <h4 class="mt-4">Personal Details</h4>
+            <div class="row">
+                <div class="col-sm-6">
+                    <label class="form-label fw-bold">Gender</label>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="gender" value="male">
+                        <label class="form-check-label">Male</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="gender" value="female">
+                        <label class="form-check-label">Female</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="gender" value="other">
+                        <label class="form-check-label">Other</label>
+                    </div>
+                </div>
+
+                <div class="col-sm-6">
+                    <label class="form-label fw-bold">Hobbies</label>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="checkbox" value="h1">
+                        <label class="form-check-label">Reading</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="checkbox" value="h2">
+                        <label class="form-check-label">Traveling</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="checkbox" value="h3">
+                        <label class="form-check-label">Photography</label>
+                    </div>
+                </div>
+            </div>
+
+            <h4 class="mt-4">Preference</h4>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" value="newsletter" checked>
+                        <label class="form-check-label">Subscribe to newsletter</label>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 mb-4">
+                    <h5 class="mb-1">Satisfaction Level</h5>
+                    <div class="d-flex justify-content-between mb-1">
+                        <span>Very Poor</span>
+                        <span>Poor</span>
+                        <span>Average</span>
+                        <span>Good</span>
+                        <span>Excellent</span>
+                    </div>
+                    <input type="range" class="form-range" min="1" max="5" step="1">
+                </div>
+            </div>
+
+            <h4>Donation</h4>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="input-group">
+                        <span class="input-group-text">Rs</span>
+                        <input type="text" class="form-control" placeholder="Amount">
+                    </div>
+                </div>
+
+                <div class="col-md-9 mb-5">
+                    <div class="input-group">
+                        <span class="input-group-text">First and Last Name</span>
+                        <input type="text" class="form-control">
+                        <input type="text" class="form-control">
+                    </div>
+                </div>
+            </div>
+
+            <div class="row md-4">
+                <div class="col-md-12">
+                    <div class="form-floating">
+                        <textarea class="form-control" id="comment" placeholder="Leave Comments" style="height: 100px;"></textarea>
+                        <label for="Comment">Comments</label>
+                    </div>
+                </div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary w-100">Submit Form</button>
+        </form>
+    </div>
+</body>
+</html>
