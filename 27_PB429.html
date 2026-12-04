@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap 5 Offcanvas & Modal Demo</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+</head>
+<body class="bg-light">
+
+  <!-- Main Page Content -->
+  <div class="container py-5 text-center">
+    <div class="card mx-auto shadow-sm" style="max-width: 400px;">
+      <div class="card-body">
+        <h5 class="card-title">Wireless Headphones</h5>
+        <p class="card-text text-muted">$99.00</p>
+        <!-- Add to Cart Button (Triggers Offcanvas) -->
+        <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right-Side Offcanvas Component -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title" id="cartOffcanvasLabel">Shopping Cart</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <p class="text-success fw-semibold">Product has been added to your cart successfully.</p>
+      <p>Would you like to proceed to checkout?</p>
+      
+      <!-- Checkout Button (Triggers Modal) -->
+      <button type="button" class="btn btn-success mt-2" data-bs-toggle="modal" data-bs-target="#checkoutModal">
+        Checkout
+      </button>
+    </div>
+  </div>
+
+  <!-- Confirmation Modal Component (No Header) -->
+  <div class="modal fade" id="checkoutModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        
+        <!-- Modal Body -->
+        <div class="modal-body">
+          <p class="mb-0">Are you sure you want to proceed with the checkout?</p>
+        </div>
+        
+        <!-- Modal Footer -->
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle CDN (Includes Popper) -->
+  <script src="https://jsdelivr.net"></script>
+</body>
+</html>
